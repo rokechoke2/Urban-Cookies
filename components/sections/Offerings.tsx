@@ -21,8 +21,8 @@ export function Offerings() {
   return (
     <Section
       id="offerings"
-      className="bg-neutral-200"
-      topDivider={<WaveDivider className="fill-neutral-200" />}
+      className="bg-[#fdf6ee]"
+      topDivider={<WaveDivider className="fill-[#fdf6ee]" />}
     >
       <SectionHeading title={offerings.title} subtitle={offerings.subtitle} />
 

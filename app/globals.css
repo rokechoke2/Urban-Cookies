@@ -2,12 +2,12 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #1a1a1a;
+  --foreground: #1f2a4d;
 
-  --primary: #1a1a1a;
+  --primary: #2c6fd6;
   --primary-foreground: #ffffff;
-  --secondary: #4a4a4a;
-  --accent: #f4f4f5;
+  --secondary: #ec5c97;
+  --accent: #fbd5e2;
 }
 
 @theme inline {
@@ -18,8 +18,8 @@
   --color-secondary: var(--secondary);
   --color-accent: var(--accent);
 
-  --font-heading: var(--font-sans);
-  --font-body: var(--font-sans);
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
 }
 
 html {

@@ -1,13 +1,21 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Baloo_2, Nunito } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site.config";
 import { LanguageProvider } from "@/components/providers/LanguageProvider";
 import { JsonLd } from "@/components/seo/JsonLd";
 
-const sans = Geist({
+const heading = Baloo_2({
   subsets: ["latin"],
-  variable: "--font-sans",
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-heading",
+  display: "swap",
+});
+
+const body = Nunito({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-body",
   display: "swap",
 });
 
@@ -37,7 +45,10 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang={locale} className={`${sans.variable} h-full antialiased`}>
+    <html
+      lang={locale}
+      className={`${heading.variable} ${body.variable} h-full antialiased`}
+    >
       <body className="min-h-full font-body">
         <JsonLd />
         <LanguageProvider>{children}</LanguageProvider>
